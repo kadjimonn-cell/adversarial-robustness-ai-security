@@ -25,3 +25,6 @@ adversarial robustness, AI security, adversarial examples, FGSM, Fast Gradient S
 ## Citation
 
 Kouatonou, Adjimon (2026). *The Digit That Lied: How an AI Can Be Fooled by Changes a Human Barely Sees, and What Defenders Should Do About It*. Zenodo. https://doi.org/10.5281/zenodo.25068910
+
+LinkedIn Article: https://www.linkedin.com/pulse/digit-lied-how-ai-can-fooled-changes-human-barely-sees-kouatonou--ecirc/
+
