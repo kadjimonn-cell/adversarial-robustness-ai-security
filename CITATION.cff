@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite Research Paper No. 07."
+title: "The Digit That Lied: How an AI Can Be Fooled by Changes a Human Barely Sees, and What Defenders Should Do About It"
+authors:
+  - family-names: "Kouatonou"
+    given-names: "Adjimon"
+    affiliation: "Mercy University"
+    orcid: "https://orcid.org/0009-0005-5500-4919"
+doi: "10.5281/zenodo.25068910"
+date-released: "2026-12-10"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/kadjimonn-cell/adversarial-robustness-ai-security"
+url: "https://doi.org/10.5281/zenodo.25068910"
+keywords:
+  - adversarial machine learning
+  - AI security
+  - cybersecurity
+  - FGSM
+  - adversarial robustness
+  - Zero Trust
+  - multilayer perceptron
+  - load_digits
+  - input quantization
+  - adversarial training
+preferred-citation:
+  type: article
+  title: "The Digit That Lied: How an AI Can Be Fooled by Changes a Human Barely Sees, and What Defenders Should Do About It"
+  authors:
+    - family-names: "Kouatonou"
+      given-names: "Adjimon"
+      affiliation: "Mercy University"
+      orcid: "https://orcid.org/0009-0005-5500-4919"
+  doi: "10.5281/zenodo.25068910"
+  date-published: "2026-12-10"
+  pages: "1-8"
+  url: "https://doi.org/10.5281/zenodo.25068910"
