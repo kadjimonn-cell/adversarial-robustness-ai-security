@@ -8,7 +8,7 @@
 
 **Date:** December 10, 2026 | **Pages:** 1-8 (8 pages) | **Type:** Working paper
 
-**DOI:** [10.5281/zenodo.25068910](https://doi.org/10.5281/zenodo.25068910)
+**DOI:** [10.5281/zenodo.25428244](https://doi.org/10.5281/zenodo.25428244)
 
 **Notebook:** [Open in Google Colab](https://colab.research.google.com/drive/1u1I5YfC9ql5WTSHOMdjb5CtS26cb7gFb?usp=sharing)
 
@@ -34,11 +34,11 @@ adversarial machine learning, AI security, cybersecurity, FGSM, adversarial robu
 
 ## Citation
 
-Kouatonou, Adjimon (2026). *The Digit That Lied: How an AI Can Be Fooled by Changes a Human Barely Sees, and What Defenders Should Do About It*. Zenodo. https://doi.org/10.5281/zenodo.25068910
+Kouatonou, Adjimon (2026). *The Digit That Lied: How an AI Can Be Fooled by Changes a Human Barely Sees, and What Defenders Should Do About It*. Zenodo. https://doi.org/10.5281/zenodo.25428244
 
 ## Verified links
 
-- Zenodo: https://zenodo.org/records/25068910
+- Zenodo: https://zenodo.org/records/25428244
 - GitHub: https://github.com/kadjimonn-cell/adversarial-robustness-ai-security
 - Colab: https://colab.research.google.com/drive/1u1I5YfC9ql5WTSHOMdjb5CtS26cb7gFb?usp=sharing
 - ResearchGate: https://www.researchgate.net/publication/419149409_The_Digit_That_Lied_When_9844_Accuracy_Falls_to_4844
