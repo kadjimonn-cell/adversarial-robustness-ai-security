@@ -6,11 +6,11 @@ authors:
     given-names: "Adjimon"
     affiliation: "Mercy University"
     orcid: "https://orcid.org/0009-0005-5500-4919"
-doi: "10.5281/zenodo.25068910"
+doi: "10.5281/zenodo.25428244"
 date-released: "2026-12-10"
 license: "CC-BY-4.0"
 repository-code: "https://github.com/kadjimonn-cell/adversarial-robustness-ai-security"
-url: "https://doi.org/10.5281/zenodo.25068910"
+url: "https://doi.org/10.5281/zenodo.25428244"
 keywords:
   - adversarial machine learning
   - AI security
@@ -30,7 +30,7 @@ preferred-citation:
       given-names: "Adjimon"
       affiliation: "Mercy University"
       orcid: "https://orcid.org/0009-0005-5500-4919"
-  doi: "10.5281/zenodo.25068910"
+  doi: "10.5281/zenodo.25428244"
   date-published: "2026-12-10"
   pages: "1-8"
-  url: "https://doi.org/10.5281/zenodo.25068910"
+  url: "https://doi.org/10.5281/zenodo.25428244"
